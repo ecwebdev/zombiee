@@ -1,0 +1,1 @@
+{"parts": [{"mat": "medical_box", "n": 450, "pos": 0, "nor": 5400, "uv": 10800, "idx": 14400, "ni": 1629, "it": "H"}], "mats": {"medical_box": {"alpha": "OPAQUE", "cull": false, "diff": "med_box_medical_box_diff.jpg", "nor": "med_box_medical_box_nor.jpg", "arm": "med_box_medical_box_arm.jpg"}}}

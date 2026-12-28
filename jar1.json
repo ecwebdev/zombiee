@@ -1,0 +1,1 @@
+{"parts": [{"mat": "ceramic_vase_01", "n": 357, "pos": 0, "nor": 4284, "uv": 8568, "idx": 11424, "ni": 1857, "it": "H"}], "mats": {"ceramic_vase_01": {"alpha": "OPAQUE", "cull": false, "diff": "jar1_ceramic_vase_01_diff.jpg", "nor": "jar1_ceramic_vase_01_nor.jpg", "arm": "jar1_ceramic_vase_01_arm.jpg"}}}

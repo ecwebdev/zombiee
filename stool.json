@@ -1,0 +1,1 @@
+{"parts": [{"mat": "metal_stool_01", "n": 385, "pos": 0, "nor": 4620, "uv": 9240, "idx": 12320, "ni": 1500, "it": "H"}], "mats": {"metal_stool_01": {"alpha": "OPAQUE", "cull": false, "diff": "stool_metal_stool_01_diff.jpg", "nor": "stool_metal_stool_01_nor.jpg", "arm": "stool_metal_stool_01_arm.jpg"}}}

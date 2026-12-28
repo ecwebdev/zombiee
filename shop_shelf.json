@@ -1,0 +1,1 @@
+{"parts": [{"mat": "wooden_display_shelves_01", "n": 830, "pos": 0, "nor": 9960, "uv": 19920, "idx": 26560, "ni": 2700, "it": "H"}], "mats": {"wooden_display_shelves_01": {"alpha": "OPAQUE", "cull": false, "diff": "shop_shelf_wooden_display_shelves_01_diff.jpg", "nor": "shop_shelf_wooden_display_shelves_01_nor.jpg", "arm": "shop_shelf_wooden_display_shelves_01_arm.jpg"}}}

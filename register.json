@@ -1,0 +1,1 @@
+{"parts": [{"mat": "CashRegister_01", "n": 1356, "pos": 0, "nor": 16272, "uv": 32544, "idx": 43392, "ni": 3600, "it": "H"}], "mats": {"CashRegister_01": {"alpha": "OPAQUE", "cull": false, "diff": "register_CashRegister_01_diff.jpg", "nor": "register_CashRegister_01_nor.jpg", "arm": "register_CashRegister_01_arm.jpg"}}}

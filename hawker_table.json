@@ -1,0 +1,1 @@
+{"parts": [{"mat": "coffee_table_round_01", "n": 656, "pos": 0, "nor": 7872, "uv": 15744, "idx": 20992, "ni": 2700, "it": "H"}], "mats": {"coffee_table_round_01": {"alpha": "OPAQUE", "cull": false, "diff": "hawker_table_coffee_table_round_01_diff.jpg", "nor": "hawker_table_coffee_table_round_01_nor.jpg", "arm": "hawker_table_coffee_table_round_01_arm.jpg"}}}
