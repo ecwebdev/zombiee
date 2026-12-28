@@ -1,0 +1,1 @@
+{"parts": [{"mat": "food_apple_01", "n": 154, "pos": 0, "nor": 1848, "uv": 3696, "idx": 4928, "ni": 597, "it": "H"}], "mats": {"food_apple_01": {"alpha": "OPAQUE", "cull": false, "diff": "apple_food_apple_01_diff.jpg", "nor": "apple_food_apple_01_nor.jpg", "arm": "apple_food_apple_01_arm.jpg"}}}

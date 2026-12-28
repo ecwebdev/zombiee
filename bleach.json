@@ -1,0 +1,1 @@
+{"parts": [{"mat": "bleach_bottle", "n": 312, "pos": 0, "nor": 3744, "uv": 7488, "idx": 9984, "ni": 1401, "it": "H"}], "mats": {"bleach_bottle": {"alpha": "OPAQUE", "cull": false, "diff": "bleach_bleach_bottle_diff.jpg", "nor": "bleach_bleach_bottle_nor.jpg", "arm": "bleach_bleach_bottle_arm.jpg"}}}

@@ -1,0 +1,1 @@
+{"parts": [{"mat": "plastic_crate_01", "n": 970, "pos": 0, "nor": 11640, "uv": 23280, "idx": 31040, "ni": 3864, "it": "H"}], "mats": {"plastic_crate_01": {"alpha": "OPAQUE", "cull": false, "diff": "crate_plastic_crate_01_diff.jpg", "nor": "crate_plastic_crate_01_nor.jpg", "arm": "crate_plastic_crate_01_arm.jpg"}}}

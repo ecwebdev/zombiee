@@ -1,0 +1,1 @@
+{"parts": [{"mat": "multi_cleaner_bottle", "n": 233, "pos": 0, "nor": 2796, "uv": 5592, "idx": 7456, "ni": 975, "it": "H"}], "mats": {"multi_cleaner_bottle": {"alpha": "OPAQUE", "cull": false, "diff": "cleaner_multi_cleaner_bottle_diff.jpg", "nor": "cleaner_multi_cleaner_bottle_nor.jpg", "arm": "cleaner_multi_cleaner_bottle_arm.jpg"}}}

@@ -1,0 +1,1 @@
+{"parts": [{"mat": "Material.008", "n": 502, "pos": 0, "nor": 6024, "uv": 12048, "idx": 16064, "ni": 2097, "it": "H"}], "mats": {"Material.008": {"alpha": "OPAQUE", "cull": false, "diff": "bananas_Material.008_diff.jpg", "nor": "bananas_Material.008_nor.jpg", "arm": "bananas_Material.008_arm.jpg"}}}

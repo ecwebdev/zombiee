@@ -1,0 +1,1 @@
+{"parts": [{"mat": "russian_food_cans_01", "n": 216, "pos": 0, "nor": 2592, "uv": 5184, "idx": 6912, "ni": 900, "it": "H"}], "mats": {"russian_food_cans_01": {"alpha": "OPAQUE", "cull": false, "diff": "cans_russian_food_cans_01_diff.jpg", "nor": "cans_russian_food_cans_01_nor.jpg", "arm": "cans_russian_food_cans_01_arm.jpg"}}}

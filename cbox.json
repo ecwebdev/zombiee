@@ -1,0 +1,1 @@
+{"parts": [{"mat": "cardboard_box_01", "n": 229, "pos": 0, "nor": 2748, "uv": 5496, "idx": 7328, "ni": 1194, "it": "H"}], "mats": {"cardboard_box_01": {"alpha": "OPAQUE", "cull": false, "diff": "cbox_cardboard_box_01_diff.jpg", "nor": "cbox_cardboard_box_01_nor.jpg", "arm": "cbox_cardboard_box_01_arm.jpg"}}}

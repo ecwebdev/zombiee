@@ -1,0 +1,1 @@
+{"parts": [{"mat": "long_life_food", "n": 333, "pos": 0, "nor": 3996, "uv": 7992, "idx": 10656, "ni": 1197, "it": "H"}], "mats": {"long_life_food": {"alpha": "OPAQUE", "cull": false, "diff": "food_box_long_life_food_diff.jpg", "nor": "food_box_long_life_food_nor.jpg", "arm": "food_box_long_life_food_arm.jpg"}}}

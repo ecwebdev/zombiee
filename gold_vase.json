@@ -1,0 +1,1 @@
+{"parts": [{"mat": "brass_vase_001", "n": 406, "pos": 0, "nor": 4872, "uv": 9744, "idx": 12992, "ni": 1800, "it": "H"}], "mats": {"brass_vase_001": {"alpha": "OPAQUE", "cull": false, "diff": "gold_vase_brass_vase_001_diff.jpg", "nor": "gold_vase_brass_vase_001_nor.jpg", "arm": "gold_vase_brass_vase_001_arm.jpg"}}}
