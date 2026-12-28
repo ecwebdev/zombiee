@@ -1,1 +1,0 @@
-{"parts": [{"mat": "hamburger_buns", "n": 184, "pos": 0, "nor": 2208, "uv": 4416, "idx": 5888, "ni": 894, "it": "H"}], "mats": {"hamburger_buns": {"alpha": "OPAQUE", "cull": false, "diff": "buns_hamburger_buns_diff.jpg", "nor": "buns_hamburger_buns_nor.jpg", "arm": "buns_hamburger_buns_arm.jpg"}}}

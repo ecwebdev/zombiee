@@ -1,1 +1,0 @@
-{"parts": [{"mat": "plastic_jerrycan", "n": 452, "pos": 0, "nor": 5424, "uv": 10848, "idx": 14464, "ni": 1494, "it": "H"}], "mats": {"plastic_jerrycan": {"alpha": "OPAQUE", "cull": false, "diff": "jerrycan_plastic_jerrycan_diff.jpg", "nor": "jerrycan_plastic_jerrycan_nor.jpg", "arm": "jerrycan_plastic_jerrycan_arm.jpg"}}}

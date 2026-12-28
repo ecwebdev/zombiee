@@ -1,1 +1,0 @@
-{"parts": [{"mat": "oil_tin", "n": 285, "pos": 0, "nor": 3420, "uv": 6840, "idx": 9120, "ni": 1200, "it": "H"}], "mats": {"oil_tin": {"alpha": "OPAQUE", "cull": false, "diff": "oil_tin_oil_tin_diff.jpg", "nor": "oil_tin_oil_tin_nor.jpg", "arm": "oil_tin_oil_tin_arm.jpg"}}}

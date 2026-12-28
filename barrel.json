@@ -1,1 +1,0 @@
-{"parts": [{"mat": "Barrel_01", "n": 469, "pos": 0, "nor": 5628, "uv": 11256, "idx": 15008, "ni": 2100, "it": "H"}], "mats": {"Barrel_01": {"alpha": "OPAQUE", "cull": false, "diff": "barrel_Barrel_01_diff.jpg", "nor": "barrel_Barrel_01_nor.jpg", "arm": "barrel_Barrel_01_arm.jpg"}}}

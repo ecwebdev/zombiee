@@ -1,1 +1,0 @@
-{"parts": [{"mat": "croissant", "n": 160, "pos": 0, "nor": 1920, "uv": 3840, "idx": 5120, "ni": 900, "it": "H"}], "mats": {"croissant": {"alpha": "OPAQUE", "cull": false, "diff": "croissant_croissant_diff.jpg", "nor": "croissant_croissant_nor.jpg", "arm": "croissant_croissant_arm.jpg"}}}

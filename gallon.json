@@ -1,1 +1,0 @@
-{"parts": [{"mat": "plastic_bottle_gallon", "n": 239, "pos": 0, "nor": 2868, "uv": 5736, "idx": 7648, "ni": 1197, "it": "H"}], "mats": {"plastic_bottle_gallon": {"alpha": "OPAQUE", "cull": false, "diff": "gallon_plastic_bottle_gallon_diff.jpg", "nor": "gallon_plastic_bottle_gallon_nor.jpg", "arm": "gallon_plastic_bottle_gallon_arm.jpg"}}}

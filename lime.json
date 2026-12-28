@@ -1,1 +1,0 @@
-{"parts": [{"mat": "food_lime_01", "n": 105, "pos": 0, "nor": 1260, "uv": 2520, "idx": 3360, "ni": 474, "it": "H"}], "mats": {"food_lime_01": {"alpha": "OPAQUE", "cull": false, "diff": "lime_food_lime_01_diff.jpg", "nor": "lime_food_lime_01_nor.jpg", "arm": "lime_food_lime_01_arm.jpg"}}}
